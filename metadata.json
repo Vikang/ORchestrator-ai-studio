@@ -1,0 +1,6 @@
+{
+  "name": "Autonomous Surgical Console",
+  "description": "Real-time computer vision simulation for automated surgical incision, layer analysis, structure tracking, and motion adaptive planning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
